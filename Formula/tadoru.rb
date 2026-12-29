@@ -1,9 +1,9 @@
 class Tadoru < Formula
   desc "DNS server for a home network that blocks ads and serves local names"
   homepage "https://tadorudns.com"
-  url "https://github.com/bitcldr/tadoru/releases/download/v0.1.0-alpha.7/tadoru-0.1.0-alpha.7-macos-arm64.tar.gz"
-  version "0.1.0-alpha.7"
-  sha256 "01efbdb426d8a30c5b05b773bf85236b23c387003f5b6ab2b75fd34d39ad00d2"
+  url "https://github.com/bitcldr/tadoru/releases/download/v0.1.0-alpha.8/tadoru-0.1.0-alpha.8-macos-arm64.tar.gz"
+  version "0.1.0-alpha.8"
+  sha256 "2bd2b24a46249800c64a5425230cc90efd476b5c8790a72c704fe03ba7ae42e6"
   license "Apache-2.0"
 
   on_macos do
@@ -13,12 +13,12 @@ class Tadoru < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/bitcldr/tadoru/releases/download/v0.1.0-alpha.7/tadoru-0.1.0-alpha.7-linux-arm64.tar.gz"
-      sha256 "2a2d813a9b6d6cdc24c391dd42de62d83d6913529667f7393c60405910b4dce5"
+      url "https://github.com/bitcldr/tadoru/releases/download/v0.1.0-alpha.8/tadoru-0.1.0-alpha.8-linux-arm64.tar.gz"
+      sha256 "75df8d6791c0baf5fa192405013ba016de4bc7f6a2dd8f8f28d62f8eb7aa89d1"
     end
     on_intel do
-      url "https://github.com/bitcldr/tadoru/releases/download/v0.1.0-alpha.7/tadoru-0.1.0-alpha.7-linux-amd64.tar.gz"
-      sha256 "73ad0986357dec5b4758cf50421642cef2f4eb70dfb16a4d4bd4ff05cb8fa374"
+      url "https://github.com/bitcldr/tadoru/releases/download/v0.1.0-alpha.8/tadoru-0.1.0-alpha.8-linux-amd64.tar.gz"
+      sha256 "ebe9e7d24e93387fa1dd85b68173c99a075b209e1ef4de66ac12b068600926ee"
     end
   end
 
